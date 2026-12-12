@@ -56,9 +56,6 @@ The simulator uses expected crash counts and published research to estimate pote
 
 The planned technology stack includes Python, PostgreSQL/PostGIS, XGBoost, REST APIs and a web application interface.
 
-## My contribution
-
-My work focuses on the Scenario Simulator, including the methodology for evaluating proposed road interventions, selecting applicable crash modification factors, and communicating estimates and limitations.
 
 ## Limitations
 
@@ -78,4 +75,4 @@ Full implementation, integration and validation are planned for the next project
 
 American University of Sharjah (AUS) — Computer Engineering senior design group project.
 
-This repository presents a high-level technical summary only. Internal documents, personal identifiers and restricted materials are excluded. No license for redistribution of group work is asserted.
+
