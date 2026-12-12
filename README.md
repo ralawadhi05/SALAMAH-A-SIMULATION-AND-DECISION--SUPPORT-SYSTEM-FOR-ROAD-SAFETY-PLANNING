@@ -2,6 +2,14 @@
 
 Salamah is a Dubai-focused road safety decision-support system developed as a Computer Engineering senior design project at the American University of Sharjah (AUS). Its design connects statistical crash-risk estimation, machine learning and evidence-based intervention analysis to help planners compare road improvements before implementation.
 
+**Geospatial Analytics · Applied Machine Learning · Statistical Modeling · Decision Support**
+
+## Project at a glance
+
+Salamah addresses a practical urban engineering question: where should road safety improvements be prioritized, and what change in crash frequency could a proposed intervention produce? The design integrates four complementary analytical modules rather than relying on raw crash counts or a conversational interface alone.
+
+**Project phase:** Senior Design I — system architecture, methodology and initial data preparation.
+
 ## Motivation
 
 Historical crash counts alone do not account for differences in road length and road type. Salamah combines statistical analysis, machine learning and scenario evaluation to support more informed road safety planning in Dubai.
@@ -43,7 +51,26 @@ The proposed simulator evaluates three interventions:
 - Adjusting a road's speed limit.
 - Adding a traffic lane where applicable.
 
-The simulator uses expected crash counts and published research to estimate potential changes in annual crashes. Results are intended to include uncertainty ranges and source references. Where evidence is insufficient, the system should report that a reliable estimate cannot be made.
+The scenario simulator combines a baseline expected crash count from the Risk Map with intervention-specific evidence. The design uses Crash Modification Factors (CMFs) for applicable infrastructure changes and the Power Model for speed changes.
+
+```text
+Expected crashes after intervention = baseline expected crashes × CMF
+Estimated crashes avoided = baseline expected crashes × (1 − CMF)
+```
+
+For each scenario, the planned output includes the estimated change, uncertainty range and supporting source. Applicability is checked against intersection geometry, road characteristics and available data. Where a defensible estimate cannot be established, the simulator reports insufficient evidence rather than inventing a result.
+
+### Engineering decisions
+
+| Design decision | Rationale |
+|---|---|
+| Empirical Bayes risk estimation | Reduce the influence of random fluctuations in observed crash counts |
+| Time–space secondary-crash labeling | Establish a reproducible proxy for nearby subsequent incidents |
+| Research-based intervention factors | Connect scenario estimates to published road-safety evidence |
+| Tool-assisted AI | Keep numerical analysis in dedicated analytical components |
+| Public data strategy | Design around accessible road and incident information |
+
+These are methodology and architecture decisions documented for the senior design project, not claims of deployed performance.
 
 ## Data and engineering methods
 
