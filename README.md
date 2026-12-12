@@ -1,6 +1,6 @@
 # Salamah — A Simulation and Decision-Support System for Road Safety Planning
 
-Salamah is an ongoing Computer Engineering senior design project at the American University of Sharjah (AUS). It is designed to help road safety planners identify high-risk locations, estimate secondary crash risk and compare proposed road improvements before implementation.
+Salamah is a Dubai-focused road safety decision-support system developed as a Computer Engineering senior design project at the American University of Sharjah (AUS). Its design connects statistical crash-risk estimation, machine learning and evidence-based intervention analysis to help planners compare road improvements before implementation.
 
 ## Motivation
 
@@ -57,7 +57,7 @@ The simulator uses expected crash counts and published research to estimate pote
 The planned technology stack includes Python, PostgreSQL/PostGIS, XGBoost, REST APIs and a web application interface.
 
 
-## Limitations
+## Engineering assumptions and responsible use
 
 - Public traffic volume data is unavailable for the proposed analysis.
 - Speed and lane information is available only for selected roads.
@@ -69,10 +69,10 @@ The planned technology stack includes Python, PostgreSQL/PostGIS, XGBoost, REST 
 
 Senior Design I — Fall 2026: requirements, technical design, literature review and initial data preparation.
 
-Full implementation, integration and validation are planned for the next project phase. This repository currently serves as a technical portfolio overview; it does not contain the complete application source code or validated performance results.
+The Senior Design I deliverable establishes the technical architecture, methodology and implementation roadmap. This repository presents the system design; integration and validation belong to the next project phase.
 
 ## Academic context
 
-American University of Sharjah (AUS) — Computer Engineering senior design group project.
+Rouda Alawadhi — Computer Engineering, American University of Sharjah (AUS). Collaborative senior design project.
 
 
